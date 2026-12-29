@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Non-Stop Film | Film, TV, Music Video &amp; Commercial Production London</title>
-  <meta name="description" content="London &amp; Hong Kong-based film, television, music video, commercial, and corporate production company delivering cinema-grade storytelling." />
+  <meta name="description" content="London &amp; Hong Kong-based film, television, music video, commercial, and corporate production company delivering cinema-grade storytelling from development and cinematography to final grade." />
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -35,18 +35,13 @@
       overflow-x: hidden;
     }
     .glass-nav {
-      background: rgba(10, 10, 12, 0.92);
+      background: rgba(10, 10, 12, 0.85);
       backdrop-filter: blur(12px);
       border-bottom: 1px solid rgba(255, 255, 255, 0.08);
     }
-    .hero-bg {
-      background-image:
-        linear-gradient(to top, #0A0A0C 5%, rgba(10, 10, 12, 0.72) 55%, rgba(10, 10, 12, 0.45) 100%),
-        linear-gradient(to right, #0A0A0C 15%, rgba(10, 10, 12, 0.55) 65%, rgba(10, 10, 12, 0.25) 100%),
-        url('hero-bts.jpg'),
-        url('https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?auto=format&fit=crop&w=2070&q=80');
-      background-size: cover;
-      background-position: center;
+    .film-grain {
+      background-image: radial-gradient(rgba(255, 255, 255, 0.04) 1px, transparent 0);
+      background-size: 24px 24px;
     }
     .project-card:hover .project-overlay {
       opacity: 1;
@@ -59,25 +54,34 @@
 <body class="antialiased selection:bg-gold selection:text-obsidian">
 
   <!-- Navigation -->
-  <header class="fixed top-0 left-0 right-0 z-50 glass-nav">
+  <header class="fixed top-0 left-0 right-0 z-50 glass-nav transition-all duration-300">
     <div class="max-w-7xl mx-auto px-6 lg:px-10 h-20 flex items-center justify-between">
-      <a href="#" class="flex items-center">
-        <img src="logo.png" alt="Non-Stop Film" class="h-9 sm:h-10 w-auto object-contain" />
+      <a href="#" class="flex items-center gap-3">
+        <img
+          src="logo.png"
+          onerror="this.onerror=null;this.src='';"
+          alt="Non-Stop Film"
+          class="h-9 sm:h-10 w-auto object-contain"
+        />
+        <span class="font-display font-bold text-xl tracking-wider uppercase text-white flex items-center gap-2.5 [img:not([src])_+_span]:inline-block hidden">
+          <span class="w-2.5 h-2.5 rounded-full bg-gold inline-block animate-pulse"></span>
+          Non-Stop Film
+        </span>
       </a>
 
       <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-gray-300">
-        <a href="#work" class="hover:text-gold transition-colors">Selected Credits</a>
-        <a href="#services" class="hover:text-gold transition-colors">Capabilities</a>
-        <a href="#advantage" class="hover:text-gold transition-colors">Why Us</a>
-        <a href="#bts" class="hover:text-gold transition-colors">On Set</a>
+        <a href="#work" class="hover:text-gold transition-colors">Selected Portfolio</a>
+        <a href="#services" class="hover:text-gold transition-colors">What We Do</a>
+        <a href="#advantage" class="hover:text-gold transition-colors">Why Non-Stop</a>
+        <a href="#bts" class="hover:text-gold transition-colors">Behind The Scenes</a>
         <a href="#process" class="hover:text-gold transition-colors">Process</a>
         <a href="#contact" class="px-5 py-2.5 bg-gold text-obsidian font-semibold rounded-sm hover:bg-goldLight transition-colors">
-          Start a Project
+          Get in Touch
         </a>
       </nav>
 
       <!-- Mobile Menu Button -->
-      <button id="mobile-menu-btn" type="button" class="md:hidden text-gray-200 hover:text-gold focus:outline-none" aria-label="Toggle Menu">
+      <button id="mobile-menu-btn" class="md:hidden text-gray-200 hover:text-gold focus:outline-none" aria-label="Toggle Menu">
         <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
           <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
         </svg>
@@ -86,18 +90,29 @@
 
     <!-- Mobile Dropdown -->
     <div id="mobile-menu" class="hidden md:hidden bg-charcoal border-b border-white/10 px-6 py-6 space-y-4">
-      <a href="#work" class="block text-gray-200 hover:text-gold text-base">Selected Credits</a>
-      <a href="#services" class="block text-gray-200 hover:text-gold text-base">Capabilities</a>
-      <a href="#advantage" class="block text-gray-200 hover:text-gold text-base">Why Us</a>
-      <a href="#bts" class="block text-gray-200 hover:text-gold text-base">On Set</a>
+      <a href="#work" class="block text-gray-200 hover:text-gold text-base">Selected Portfolio</a>
+      <a href="#services" class="block text-gray-200 hover:text-gold text-base">What We Do</a>
+      <a href="#advantage" class="block text-gray-200 hover:text-gold text-base">Why Non-Stop</a>
+      <a href="#bts" class="block text-gray-200 hover:text-gold text-base">Behind The Scenes</a>
       <a href="#process" class="block text-gray-200 hover:text-gold text-base">Process</a>
-      <a href="#contact" class="block w-full text-center py-3 bg-gold text-obsidian font-semibold rounded-sm">Start a Project</a>
+      <a href="#contact" class="block w-full text-center py-3 bg-gold text-obsidian font-semibold rounded-sm">Get in Touch</a>
     </div>
   </header>
 
   <!-- Hero Section -->
-  <section class="relative min-h-screen flex items-center pt-20 hero-bg">
-    <div class="relative z-10 max-w-7xl mx-auto px-6 lg:px-10 py-24 w-full">
+  <section class="relative min-h-screen flex items-center pt-20 overflow-hidden">
+    <div class="absolute inset-0 z-0">
+      <img
+        src="hero-bts.jpg"
+        onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?auto=format&fit=crop&w=2070&q=80';"
+        alt="Non-Stop Film production crew and lighting on set"
+        class="w-full h-full object-cover object-center bottom opacity-65 scale-105"
+      />
+      <div class="absolute inset-0 bg-gradient-to-t from-obsidian via-obsidian/60 to-obsidian/30"></div>
+      <div class="absolute inset-0 bg-gradient-to-r from-obsidian via-obsidian/50 to-transparent"></div>
+    </div>
+
+    <div class="relative z-10 max-w-7xl mx-auto px-6 lg:px-10 py-24">
       <div class="max-w-3xl">
         <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full border border-gold/30 bg-gold/10 text-gold text-xs uppercase tracking-widest mb-6">
           <span>London &amp; Hong Kong • Film, TV &amp; Commercial Production</span>
@@ -111,10 +126,9 @@
 
         <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-4">
           <a href="#contact" class="px-8 py-4 bg-gold text-obsidian font-semibold text-sm uppercase tracking-wider rounded-sm hover:bg-goldLight transition-all text-center">
-            Request a Production Quote
+            Get in Touch
           </a>
           <button
-            type="button"
             onclick="openLightbox('https://www.youtube.com/embed/S0Wajm5NejM?autoplay=1&rel=0', 'Non-Stop Film — Cinematography & Commercial Showreel')"
             class="px-8 py-4 border border-white/25 hover:border-gold text-white hover:text-gold font-medium text-sm uppercase tracking-wider rounded-sm transition-all flex items-center justify-center gap-3 group"
           >
@@ -126,7 +140,6 @@
         </div>
       </div>
 
-      <!-- Key Metrics Bar -->
       <div class="grid grid-cols-2 md:grid-cols-4 gap-8 mt-20 pt-10 border-t border-white/10">
         <div>
           <p class="font-display text-3xl font-bold text-white">Film &amp; TV</p>
@@ -148,491 +161,48 @@
     </div>
   </section>
 
-  <!-- Selected Credits & Work Section -->
+  <!-- Selected Portfolio Section -->
   <section id="work" class="py-24 bg-charcoal border-t border-white/5">
     <div class="max-w-7xl mx-auto px-6 lg:px-10">
       <div class="flex flex-col lg:flex-row lg:items-end justify-between mb-8 gap-6">
         <div>
           <p class="text-gold text-xs uppercase tracking-widest font-semibold mb-2">Portfolio &amp; Track Record</p>
-          <h2 class="font-display text-3xl sm:text-5xl font-bold text-white">Selected Credits &amp; Productions</h2>
+          <h2 class="font-display text-3xl sm:text-5xl font-bold text-white">Selected Portfolio</h2>
         </div>
 
-        <!-- Category Filters -->
         <div class="flex flex-wrap gap-2" id="filter-buttons">
-          <button type="button" data-filter="all" class="filter-btn px-4 py-2 text-xs uppercase tracking-wider font-semibold rounded-sm bg-gold text-obsidian transition-colors">
-            All Work (31)
+          <button data-filter="all" class="filter-btn active px-4 py-2 text-xs uppercase tracking-wider font-semibold rounded-sm bg-gold text-obsidian transition-colors">
+            All Work
           </button>
-          <button type="button" data-filter="film-tv" class="filter-btn px-4 py-2 text-xs uppercase tracking-wider font-medium rounded-sm bg-slateDark text-gray-300 hover:text-white transition-colors">
-            Film &amp; TV (14)
+          <button data-filter="film-tv" class="filter-btn px-4 py-2 text-xs uppercase tracking-wider font-medium rounded-sm bg-slateDark text-gray-300 hover:text-white transition-colors">
+            Film &amp; TV
           </button>
-          <button type="button" data-filter="commercial" class="filter-btn px-4 py-2 text-xs uppercase tracking-wider font-medium rounded-sm bg-slateDark text-gray-300 hover:text-white transition-colors">
-            Commercials (8)
+          <button data-filter="commercial" class="filter-btn px-4 py-2 text-xs uppercase tracking-wider font-medium rounded-sm bg-slateDark text-gray-300 hover:text-white transition-colors">
+            Commercials
           </button>
-          <button type="button" data-filter="music-video" class="filter-btn px-4 py-2 text-xs uppercase tracking-wider font-medium rounded-sm bg-slateDark text-gray-300 hover:text-white transition-colors">
-            Music Videos (7)
+          <button data-filter="music-video" class="filter-btn px-4 py-2 text-xs uppercase tracking-wider font-medium rounded-sm bg-slateDark text-gray-300 hover:text-white transition-colors">
+            Music Videos
           </button>
-          <button type="button" data-filter="corporate" class="filter-btn px-4 py-2 text-xs uppercase tracking-wider font-medium rounded-sm bg-slateDark text-gray-300 hover:text-white transition-colors">
-            Corporate &amp; Brand (2)
+          <button data-filter="corporate" class="filter-btn px-4 py-2 text-xs uppercase tracking-wider font-medium rounded-sm bg-slateDark text-gray-300 hover:text-white transition-colors">
+            Corporate &amp; Brand
           </button>
         </div>
       </div>
 
-      <!-- Legal / Attribution Notice -->
       <div class="mb-10 px-4 py-3 bg-obsidian/70 border-l-2 border-gold/60 text-xs text-gray-400 leading-relaxed rounded-r-sm">
         <strong class="text-gray-200 font-medium">Credits &amp; Rights Notice:</strong> The showcase below features original productions by Non-Stop Film alongside selected external commissions where our founder and core crew served as Director of Photography, Camera Unit, or Production Partner. All copyrights and trademarks remain the property of their respective production houses, record labels, agencies, and commissioning brands.
       </div>
 
-      <!-- Static 31-Item Portfolio Grid -->
-      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7" id="portfolio-grid">
-
-        <!-- FILM & TV (14) -->
-        <article data-category="film-tv" onclick="openLightbox('https://www.youtube.com/embed/YgqVhaN304I?autoplay=1&rel=0', '25 — Film & TV')" class="project-card group cursor-pointer bg-obsidian rounded-sm overflow-hidden border border-white/10 flex flex-col justify-between">
-          <div class="relative aspect-video overflow-hidden bg-slateDark">
-            <img src="https://img.youtube.com/vi/YgqVhaN304I/maxresdefault.jpg" alt="25" loading="lazy" class="project-img w-full h-full object-cover transition-transform duration-700" />
-            <div class="project-overlay opacity-0 transition-opacity duration-300 absolute inset-0 bg-obsidian/60 flex items-center justify-center">
-              <span class="w-12 h-12 rounded-full bg-gold text-obsidian flex items-center justify-center shadow-lg"><svg class="w-4 h-4 fill-current ml-0.5" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
-            </div>
-            <span class="absolute top-3 left-3 px-2.5 py-1 bg-obsidian/85 text-gold text-[10px] uppercase tracking-widest border border-white/10">Film &amp; TV</span>
-          </div>
-          <div class="p-5 flex items-start justify-between gap-4">
-            <div><h3 class="font-display text-lg font-bold text-white group-hover:text-gold transition-colors">25</h3><p class="text-xs text-gray-400 mt-1.5">Cinematography &amp; Narrative Unit</p></div>
-            <span class="text-xs uppercase tracking-wider text-gray-400 group-hover:text-white shrink-0 mt-1">Watch &rarr;</span>
-          </div>
-        </article>
-
-        <article data-category="film-tv" onclick="openLightbox('https://www.youtube.com/embed/TCmRkDwnPc8?autoplay=1&rel=0', 'From Here to There — Film & TV')" class="project-card group cursor-pointer bg-obsidian rounded-sm overflow-hidden border border-white/10 flex flex-col justify-between">
-          <div class="relative aspect-video overflow-hidden bg-slateDark">
-            <img src="https://img.youtube.com/vi/TCmRkDwnPc8/maxresdefault.jpg" alt="From Here to There" loading="lazy" class="project-img w-full h-full object-cover transition-transform duration-700" />
-            <div class="project-overlay opacity-0 transition-opacity duration-300 absolute inset-0 bg-obsidian/60 flex items-center justify-center">
-              <span class="w-12 h-12 rounded-full bg-gold text-obsidian flex items-center justify-center shadow-lg"><svg class="w-4 h-4 fill-current ml-0.5" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
-            </div>
-            <span class="absolute top-3 left-3 px-2.5 py-1 bg-obsidian/85 text-gold text-[10px] uppercase tracking-widest border border-white/10">Film &amp; TV</span>
-          </div>
-          <div class="p-5 flex items-start justify-between gap-4">
-            <div><h3 class="font-display text-lg font-bold text-white group-hover:text-gold transition-colors">From Here to There</h3><p class="text-xs text-gray-400 mt-1.5">Cinematography &amp; Production Unit</p></div>
-            <span class="text-xs uppercase tracking-wider text-gray-400 group-hover:text-white shrink-0 mt-1">Watch &rarr;</span>
-          </div>
-        </article>
-
-        <article data-category="film-tv" onclick="openLightbox('https://www.youtube.com/embed/_fcgLke8mc0?autoplay=1&rel=0', 'Every Legend Ends — Film & TV')" class="project-card group cursor-pointer bg-obsidian rounded-sm overflow-hidden border border-white/10 flex flex-col justify-between">
-          <div class="relative aspect-video overflow-hidden bg-slateDark">
-            <img src="https://img.youtube.com/vi/_fcgLke8mc0/maxresdefault.jpg" alt="Every Legend Ends" loading="lazy" class="project-img w-full h-full object-cover transition-transform duration-700" />
-            <div class="project-overlay opacity-0 transition-opacity duration-300 absolute inset-0 bg-obsidian/60 flex items-center justify-center">
-              <span class="w-12 h-12 rounded-full bg-gold text-obsidian flex items-center justify-center shadow-lg"><svg class="w-4 h-4 fill-current ml-0.5" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
-            </div>
-            <span class="absolute top-3 left-3 px-2.5 py-1 bg-obsidian/85 text-gold text-[10px] uppercase tracking-widest border border-white/10">Film &amp; TV</span>
-          </div>
-          <div class="p-5 flex items-start justify-between gap-4">
-            <div><h3 class="font-display text-lg font-bold text-white group-hover:text-gold transition-colors">Every Legend Ends</h3><p class="text-xs text-gray-400 mt-1.5">Director of Photography / Camera Unit</p></div>
-            <span class="text-xs uppercase tracking-wider text-gray-400 group-hover:text-white shrink-0 mt-1">Watch &rarr;</span>
-          </div>
-        </article>
-
-        <article data-category="film-tv" onclick="openLightbox('https://www.youtube.com/embed/HUjVszPv-lc?autoplay=1&rel=0', 'Imagine If Black Boys Just Smiled At Each Other — Film & TV')" class="project-card group cursor-pointer bg-obsidian rounded-sm overflow-hidden border border-white/10 flex flex-col justify-between">
-          <div class="relative aspect-video overflow-hidden bg-slateDark">
-            <img src="https://img.youtube.com/vi/HUjVszPv-lc/maxresdefault.jpg" alt="Imagine If Black Boys Just Smiled At Each Other" loading="lazy" class="project-img w-full h-full object-cover transition-transform duration-700" />
-            <div class="project-overlay opacity-0 transition-opacity duration-300 absolute inset-0 bg-obsidian/60 flex items-center justify-center">
-              <span class="w-12 h-12 rounded-full bg-gold text-obsidian flex items-center justify-center shadow-lg"><svg class="w-4 h-4 fill-current ml-0.5" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
-            </div>
-            <span class="absolute top-3 left-3 px-2.5 py-1 bg-obsidian/85 text-gold text-[10px] uppercase tracking-widest border border-white/10">Film &amp; TV</span>
-          </div>
-          <div class="p-5 flex items-start justify-between gap-4">
-            <div><h3 class="font-display text-lg font-bold text-white group-hover:text-gold transition-colors">Imagine If Black Boys Just Smiled At Each Other</h3><p class="text-xs text-gray-400 mt-1.5">Cinematography &amp; Visual Storytelling</p></div>
-            <span class="text-xs uppercase tracking-wider text-gray-400 group-hover:text-white shrink-0 mt-1">Watch &rarr;</span>
-          </div>
-        </article>
-
-        <article data-category="film-tv" onclick="openLightbox('https://www.youtube.com/embed/Ck9A3YM0-ZM?autoplay=1&rel=0', 'Gongwoo Land II — Film & TV')" class="project-card group cursor-pointer bg-obsidian rounded-sm overflow-hidden border border-white/10 flex flex-col justify-between">
-          <div class="relative aspect-video overflow-hidden bg-slateDark">
-            <img src="https://img.youtube.com/vi/Ck9A3YM0-ZM/maxresdefault.jpg" alt="Gongwoo Land II" loading="lazy" class="project-img w-full h-full object-cover transition-transform duration-700" />
-            <div class="project-overlay opacity-0 transition-opacity duration-300 absolute inset-0 bg-obsidian/60 flex items-center justify-center">
-              <span class="w-12 h-12 rounded-full bg-gold text-obsidian flex items-center justify-center shadow-lg"><svg class="w-4 h-4 fill-current ml-0.5" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
-            </div>
-            <span class="absolute top-3 left-3 px-2.5 py-1 bg-obsidian/85 text-gold text-[10px] uppercase tracking-widest border border-white/10">Film &amp; TV</span>
-          </div>
-          <div class="p-5 flex items-start justify-between gap-4">
-            <div><h3 class="font-display text-lg font-bold text-white group-hover:text-gold transition-colors">Gongwoo Land II</h3><p class="text-xs text-gray-400 mt-1.5">Cinematography &amp; Drama Unit</p></div>
-            <span class="text-xs uppercase tracking-wider text-gray-400 group-hover:text-white shrink-0 mt-1">Watch &rarr;</span>
-          </div>
-        </article>
-
-        <article data-category="film-tv" onclick="openLightbox('https://www.youtube.com/embed/VLIP1DbArzU?autoplay=1&rel=0', 'The Manual Of Love — Film & TV')" class="project-card group cursor-pointer bg-obsidian rounded-sm overflow-hidden border border-white/10 flex flex-col justify-between">
-          <div class="relative aspect-video overflow-hidden bg-slateDark">
-            <img src="https://img.youtube.com/vi/VLIP1DbArzU/maxresdefault.jpg" alt="The Manual Of Love" loading="lazy" class="project-img w-full h-full object-cover transition-transform duration-700" />
-            <div class="project-overlay opacity-0 transition-opacity duration-300 absolute inset-0 bg-obsidian/60 flex items-center justify-center">
-              <span class="w-12 h-12 rounded-full bg-gold text-obsidian flex items-center justify-center shadow-lg"><svg class="w-4 h-4 fill-current ml-0.5" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
-            </div>
-            <span class="absolute top-3 left-3 px-2.5 py-1 bg-obsidian/85 text-gold text-[10px] uppercase tracking-widest border border-white/10">Film &amp; TV</span>
-          </div>
-          <div class="p-5 flex items-start justify-between gap-4">
-            <div><h3 class="font-display text-lg font-bold text-white group-hover:text-gold transition-colors">The Manual Of Love</h3><p class="text-xs text-gray-400 mt-1.5">Cinematography &amp; Narrative Production</p></div>
-            <span class="text-xs uppercase tracking-wider text-gray-400 group-hover:text-white shrink-0 mt-1">Watch &rarr;</span>
-          </div>
-        </article>
-
-        <article data-category="film-tv" onclick="openLightbox('https://www.youtube.com/embed/wrX2C-9JHaU?autoplay=1&rel=0', 'Another Day — Film & TV')" class="project-card group cursor-pointer bg-obsidian rounded-sm overflow-hidden border border-white/10 flex flex-col justify-between">
-          <div class="relative aspect-video overflow-hidden bg-slateDark">
-            <img src="https://img.youtube.com/vi/wrX2C-9JHaU/maxresdefault.jpg" alt="Another Day" loading="lazy" class="project-img w-full h-full object-cover transition-transform duration-700" />
-            <div class="project-overlay opacity-0 transition-opacity duration-300 absolute inset-0 bg-obsidian/60 flex items-center justify-center">
-              <span class="w-12 h-12 rounded-full bg-gold text-obsidian flex items-center justify-center shadow-lg"><svg class="w-4 h-4 fill-current ml-0.5" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
-            </div>
-            <span class="absolute top-3 left-3 px-2.5 py-1 bg-obsidian/85 text-gold text-[10px] uppercase tracking-widest border border-white/10">Film &amp; TV</span>
-          </div>
-          <div class="p-5 flex items-start justify-between gap-4">
-            <div><h3 class="font-display text-lg font-bold text-white group-hover:text-gold transition-colors">Another Day</h3><p class="text-xs text-gray-400 mt-1.5">Cinematography &amp; Camera Unit</p></div>
-            <span class="text-xs uppercase tracking-wider text-gray-400 group-hover:text-white shrink-0 mt-1">Watch &rarr;</span>
-          </div>
-        </article>
-
-        <article data-category="film-tv" onclick="openLightbox('https://www.youtube.com/embed/ofLaeX94BKo?autoplay=1&rel=0', 'Dear to. — Film & TV')" class="project-card group cursor-pointer bg-obsidian rounded-sm overflow-hidden border border-white/10 flex flex-col justify-between">
-          <div class="relative aspect-video overflow-hidden bg-slateDark">
-            <img src="https://img.youtube.com/vi/ofLaeX94BKo/maxresdefault.jpg" alt="Dear to." loading="lazy" class="project-img w-full h-full object-cover transition-transform duration-700" />
-            <div class="project-overlay opacity-0 transition-opacity duration-300 absolute inset-0 bg-obsidian/60 flex items-center justify-center">
-              <span class="w-12 h-12 rounded-full bg-gold text-obsidian flex items-center justify-center shadow-lg"><svg class="w-4 h-4 fill-current ml-0.5" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
-            </div>
-            <span class="absolute top-3 left-3 px-2.5 py-1 bg-obsidian/85 text-gold text-[10px] uppercase tracking-widest border border-white/10">Film &amp; TV</span>
-          </div>
-          <div class="p-5 flex items-start justify-between gap-4">
-            <div><h3 class="font-display text-lg font-bold text-white group-hover:text-gold transition-colors">Dear to.</h3><p class="text-xs text-gray-400 mt-1.5">Cinematography &amp; Narrative Unit</p></div>
-            <span class="text-xs uppercase tracking-wider text-gray-400 group-hover:text-white shrink-0 mt-1">Watch &rarr;</span>
-          </div>
-        </article>
-
-        <article data-category="film-tv" onclick="openLightbox('https://www.youtube.com/embed/B6PTyXBNROU?autoplay=1&rel=0', 'PUMPING HEART — Film & TV')" class="project-card group cursor-pointer bg-obsidian rounded-sm overflow-hidden border border-white/10 flex flex-col justify-between">
-          <div class="relative aspect-video overflow-hidden bg-slateDark">
-            <img src="https://img.youtube.com/vi/B6PTyXBNROU/maxresdefault.jpg" alt="PUMPING HEART" loading="lazy" class="project-img w-full h-full object-cover transition-transform duration-700" />
-            <div class="project-overlay opacity-0 transition-opacity duration-300 absolute inset-0 bg-obsidian/60 flex items-center justify-center">
-              <span class="w-12 h-12 rounded-full bg-gold text-obsidian flex items-center justify-center shadow-lg"><svg class="w-4 h-4 fill-current ml-0.5" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
-            </div>
-            <span class="absolute top-3 left-3 px-2.5 py-1 bg-obsidian/85 text-gold text-[10px] uppercase tracking-widest border border-white/10">Film &amp; TV</span>
-          </div>
-          <div class="p-5 flex items-start justify-between gap-4">
-            <div><h3 class="font-display text-lg font-bold text-white group-hover:text-gold transition-colors">PUMPING HEART</h3><p class="text-xs text-gray-400 mt-1.5">Cinematography &amp; Production Unit</p></div>
-            <span class="text-xs uppercase tracking-wider text-gray-400 group-hover:text-white shrink-0 mt-1">Watch &rarr;</span>
-          </div>
-        </article>
-
-        <article data-category="film-tv" onclick="openLightbox('https://www.youtube.com/embed/MpyFX0mNrF0?autoplay=1&rel=0', 'My Life Planning — Film & TV')" class="project-card group cursor-pointer bg-obsidian rounded-sm overflow-hidden border border-white/10 flex flex-col justify-between">
-          <div class="relative aspect-video overflow-hidden bg-slateDark">
-            <img src="https://img.youtube.com/vi/MpyFX0mNrF0/maxresdefault.jpg" alt="My Life Planning" loading="lazy" class="project-img w-full h-full object-cover transition-transform duration-700" />
-            <div class="project-overlay opacity-0 transition-opacity duration-300 absolute inset-0 bg-obsidian/60 flex items-center justify-center">
-              <span class="w-12 h-12 rounded-full bg-gold text-obsidian flex items-center justify-center shadow-lg"><svg class="w-4 h-4 fill-current ml-0.5" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
-            </div>
-            <span class="absolute top-3 left-3 px-2.5 py-1 bg-obsidian/85 text-gold text-[10px] uppercase tracking-widest border border-white/10">Film &amp; TV</span>
-          </div>
-          <div class="p-5 flex items-start justify-between gap-4">
-            <div><h3 class="font-display text-lg font-bold text-white group-hover:text-gold transition-colors">My Life Planning</h3><p class="text-xs text-gray-400 mt-1.5">Cinematography &amp; Drama Production</p></div>
-            <span class="text-xs uppercase tracking-wider text-gray-400 group-hover:text-white shrink-0 mt-1">Watch &rarr;</span>
-          </div>
-        </article>
-
-        <article data-category="film-tv" onclick="openLightbox('https://www.youtube.com/embed/9sQa6bFJGGM?autoplay=1&rel=0', 'The Drifter — Film & TV')" class="project-card group cursor-pointer bg-obsidian rounded-sm overflow-hidden border border-white/10 flex flex-col justify-between">
-          <div class="relative aspect-video overflow-hidden bg-slateDark">
-            <img src="https://img.youtube.com/vi/9sQa6bFJGGM/maxresdefault.jpg" alt="The Drifter" loading="lazy" class="project-img w-full h-full object-cover transition-transform duration-700" />
-            <div class="project-overlay opacity-0 transition-opacity duration-300 absolute inset-0 bg-obsidian/60 flex items-center justify-center">
-              <span class="w-12 h-12 rounded-full bg-gold text-obsidian flex items-center justify-center shadow-lg"><svg class="w-4 h-4 fill-current ml-0.5" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
-            </div>
-            <span class="absolute top-3 left-3 px-2.5 py-1 bg-obsidian/85 text-gold text-[10px] uppercase tracking-widest border border-white/10">Film &amp; TV</span>
-          </div>
-          <div class="p-5 flex items-start justify-between gap-4">
-            <div><h3 class="font-display text-lg font-bold text-white group-hover:text-gold transition-colors">The Drifter</h3><p class="text-xs text-gray-400 mt-1.5">Cinematography &amp; Narrative Unit</p></div>
-            <span class="text-xs uppercase tracking-wider text-gray-400 group-hover:text-white shrink-0 mt-1">Watch &rarr;</span>
-          </div>
-        </article>
-
-        <article data-category="film-tv" onclick="openLightbox('https://www.youtube.com/embed/iKOuhjaDteo?autoplay=1&rel=0', 'See the Sunrise — Film & TV')" class="project-card group cursor-pointer bg-obsidian rounded-sm overflow-hidden border border-white/10 flex flex-col justify-between">
-          <div class="relative aspect-video overflow-hidden bg-slateDark">
-            <img src="https://img.youtube.com/vi/iKOuhjaDteo/maxresdefault.jpg" alt="See the Sunrise" loading="lazy" class="project-img w-full h-full object-cover transition-transform duration-700" />
-            <div class="project-overlay opacity-0 transition-opacity duration-300 absolute inset-0 bg-obsidian/60 flex items-center justify-center">
-              <span class="w-12 h-12 rounded-full bg-gold text-obsidian flex items-center justify-center shadow-lg"><svg class="w-4 h-4 fill-current ml-0.5" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
-            </div>
-            <span class="absolute top-3 left-3 px-2.5 py-1 bg-obsidian/85 text-gold text-[10px] uppercase tracking-widest border border-white/10">Film &amp; TV</span>
-          </div>
-          <div class="p-5 flex items-start justify-between gap-4">
-            <div><h3 class="font-display text-lg font-bold text-white group-hover:text-gold transition-colors">See the Sunrise</h3><p class="text-xs text-gray-400 mt-1.5">Cinematography &amp; Camera Unit</p></div>
-            <span class="text-xs uppercase tracking-wider text-gray-400 group-hover:text-white shrink-0 mt-1">Watch &rarr;</span>
-          </div>
-        </article>
-
-        <article data-category="film-tv" onclick="openLightbox('https://www.youtube.com/embed/mKY5_kCdfbc?autoplay=1&rel=0', 'ASURA — Film & TV')" class="project-card group cursor-pointer bg-obsidian rounded-sm overflow-hidden border border-white/10 flex flex-col justify-between">
-          <div class="relative aspect-video overflow-hidden bg-slateDark">
-            <img src="https://img.youtube.com/vi/mKY5_kCdfbc/maxresdefault.jpg" alt="ASURA" loading="lazy" class="project-img w-full h-full object-cover transition-transform duration-700" />
-            <div class="project-overlay opacity-0 transition-opacity duration-300 absolute inset-0 bg-obsidian/60 flex items-center justify-center">
-              <span class="w-12 h-12 rounded-full bg-gold text-obsidian flex items-center justify-center shadow-lg"><svg class="w-4 h-4 fill-current ml-0.5" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
-            </div>
-            <span class="absolute top-3 left-3 px-2.5 py-1 bg-obsidian/85 text-gold text-[10px] uppercase tracking-widest border border-white/10">Film &amp; TV</span>
-          </div>
-          <div class="p-5 flex items-start justify-between gap-4">
-            <div><h3 class="font-display text-lg font-bold text-white group-hover:text-gold transition-colors">ASURA</h3><p class="text-xs text-gray-400 mt-1.5">Cinematography &amp; Narrative Production</p></div>
-            <span class="text-xs uppercase tracking-wider text-gray-400 group-hover:text-white shrink-0 mt-1">Watch &rarr;</span>
-          </div>
-        </article>
-
-        <article data-category="film-tv" onclick="openLightbox('https://www.youtube.com/embed/NRHJoyolkvQ?autoplay=1&rel=0', 'The Cleanse — Film & TV')" class="project-card group cursor-pointer bg-obsidian rounded-sm overflow-hidden border border-white/10 flex flex-col justify-between">
-          <div class="relative aspect-video overflow-hidden bg-slateDark">
-            <img src="https://img.youtube.com/vi/NRHJoyolkvQ/maxresdefault.jpg" alt="The Cleanse" loading="lazy" class="project-img w-full h-full object-cover transition-transform duration-700" />
-            <div class="project-overlay opacity-0 transition-opacity duration-300 absolute inset-0 bg-obsidian/60 flex items-center justify-center">
-              <span class="w-12 h-12 rounded-full bg-gold text-obsidian flex items-center justify-center shadow-lg"><svg class="w-4 h-4 fill-current ml-0.5" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
-            </div>
-            <span class="absolute top-3 left-3 px-2.5 py-1 bg-obsidian/85 text-gold text-[10px] uppercase tracking-widest border border-white/10">Film &amp; TV</span>
-          </div>
-          <div class="p-5 flex items-start justify-between gap-4">
-            <div><h3 class="font-display text-lg font-bold text-white group-hover:text-gold transition-colors">The Cleanse</h3><p class="text-xs text-gray-400 mt-1.5">Director of Photography, Cinematography &amp; Lighting Unit</p></div>
-            <span class="text-xs uppercase tracking-wider text-gray-400 group-hover:text-white shrink-0 mt-1">Watch &rarr;</span>
-          </div>
-        </article>
-
-        <!-- COMMERCIALS (8) -->
-        <article data-category="commercial" onclick="openLightbox('https://www.youtube.com/embed/dXuHMFeMXDI?autoplay=1&rel=0', 'Corinthia London — Make My Wish Come True')" class="project-card group cursor-pointer bg-obsidian rounded-sm overflow-hidden border border-white/10 flex flex-col justify-between">
-          <div class="relative aspect-video overflow-hidden bg-slateDark">
-            <img src="https://img.youtube.com/vi/dXuHMFeMXDI/maxresdefault.jpg" alt="Corinthia London — Make My Wish Come True" loading="lazy" class="project-img w-full h-full object-cover transition-transform duration-700" />
-            <div class="project-overlay opacity-0 transition-opacity duration-300 absolute inset-0 bg-obsidian/60 flex items-center justify-center">
-              <span class="w-12 h-12 rounded-full bg-gold text-obsidian flex items-center justify-center shadow-lg"><svg class="w-4 h-4 fill-current ml-0.5" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
-            </div>
-            <span class="absolute top-3 left-3 px-2.5 py-1 bg-obsidian/85 text-gold text-[10px] uppercase tracking-widest border border-white/10">Commercial</span>
-          </div>
-          <div class="p-5 flex items-start justify-between gap-4">
-            <div><h3 class="font-display text-lg font-bold text-white group-hover:text-gold transition-colors">Corinthia London — Make My Wish Come True</h3><p class="text-xs text-gray-400 mt-1.5">Cinematography &amp; Production Unit</p></div>
-            <span class="text-xs uppercase tracking-wider text-gray-400 group-hover:text-white shrink-0 mt-1">Watch &rarr;</span>
-          </div>
-        </article>
-
-        <article data-category="commercial" onclick="openLightbox('https://www.youtube.com/embed/AbhGpx-EqAM?autoplay=1&rel=0', 'Chanel x Priscilla Wong — Commercial')" class="project-card group cursor-pointer bg-obsidian rounded-sm overflow-hidden border border-white/10 flex flex-col justify-between">
-          <div class="relative aspect-video overflow-hidden bg-slateDark">
-            <img src="https://img.youtube.com/vi/AbhGpx-EqAM/maxresdefault.jpg" alt="Chanel x Priscilla Wong" loading="lazy" class="project-img w-full h-full object-cover transition-transform duration-700" />
-            <div class="project-overlay opacity-0 transition-opacity duration-300 absolute inset-0 bg-obsidian/60 flex items-center justify-center">
-              <span class="w-12 h-12 rounded-full bg-gold text-obsidian flex items-center justify-center shadow-lg"><svg class="w-4 h-4 fill-current ml-0.5" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
-            </div>
-            <span class="absolute top-3 left-3 px-2.5 py-1 bg-obsidian/85 text-gold text-[10px] uppercase tracking-widest border border-white/10">Commercial</span>
-          </div>
-          <div class="p-5 flex items-start justify-between gap-4">
-            <div><h3 class="font-display text-lg font-bold text-white group-hover:text-gold transition-colors">Chanel x Priscilla Wong</h3><p class="text-xs text-gray-400 mt-1.5">Cinematography &amp; Fashion Unit</p></div>
-            <span class="text-xs uppercase tracking-wider text-gray-400 group-hover:text-white shrink-0 mt-1">Watch &rarr;</span>
-          </div>
-        </article>
-
-        <article data-category="commercial" onclick="openLightbox('https://www.youtube.com/embed/-L9t9KeadAA?autoplay=1&rel=0', 'Asia Miles x Football — Commercial')" class="project-card group cursor-pointer bg-obsidian rounded-sm overflow-hidden border border-white/10 flex flex-col justify-between">
-          <div class="relative aspect-video overflow-hidden bg-slateDark">
-            <img src="https://img.youtube.com/vi/-L9t9KeadAA/maxresdefault.jpg" alt="Asia Miles x Football" loading="lazy" class="project-img w-full h-full object-cover transition-transform duration-700" />
-            <div class="project-overlay opacity-0 transition-opacity duration-300 absolute inset-0 bg-obsidian/60 flex items-center justify-center">
-              <span class="w-12 h-12 rounded-full bg-gold text-obsidian flex items-center justify-center shadow-lg"><svg class="w-4 h-4 fill-current ml-0.5" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
-            </div>
-            <span class="absolute top-3 left-3 px-2.5 py-1 bg-obsidian/85 text-gold text-[10px] uppercase tracking-widest border border-white/10">Commercial</span>
-          </div>
-          <div class="p-5 flex items-start justify-between gap-4">
-            <div><h3 class="font-display text-lg font-bold text-white group-hover:text-gold transition-colors">Asia Miles x Football</h3><p class="text-xs text-gray-400 mt-1.5">Cinematography &amp; Commercial Unit</p></div>
-            <span class="text-xs uppercase tracking-wider text-gray-400 group-hover:text-white shrink-0 mt-1">Watch &rarr;</span>
-          </div>
-        </article>
-
-        <article data-category="commercial" onclick="openLightbox('https://www.youtube.com/embed/zzeI_0pYYHY?autoplay=1&rel=0', 'Asia Miles Presents PayOnceEarnTwice — Commercial')" class="project-card group cursor-pointer bg-obsidian rounded-sm overflow-hidden border border-white/10 flex flex-col justify-between">
-          <div class="relative aspect-video overflow-hidden bg-slateDark">
-            <img src="https://img.youtube.com/vi/zzeI_0pYYHY/maxresdefault.jpg" alt="Asia Miles Presents PayOnceEarnTwice" loading="lazy" class="project-img w-full h-full object-cover transition-transform duration-700" />
-            <div class="project-overlay opacity-0 transition-opacity duration-300 absolute inset-0 bg-obsidian/60 flex items-center justify-center">
-              <span class="w-12 h-12 rounded-full bg-gold text-obsidian flex items-center justify-center shadow-lg"><svg class="w-4 h-4 fill-current ml-0.5" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
-            </div>
-            <span class="absolute top-3 left-3 px-2.5 py-1 bg-obsidian/85 text-gold text-[10px] uppercase tracking-widest border border-white/10">Commercial</span>
-          </div>
-          <div class="p-5 flex items-start justify-between gap-4">
-            <div><h3 class="font-display text-lg font-bold text-white group-hover:text-gold transition-colors">Asia Miles Presents PayOnceEarnTwice</h3><p class="text-xs text-gray-400 mt-1.5">Cinematography &amp; Commercial Unit</p></div>
-            <span class="text-xs uppercase tracking-wider text-gray-400 group-hover:text-white shrink-0 mt-1">Watch &rarr;</span>
-          </div>
-        </article>
-
-        <article data-category="commercial" onclick="openLightbox('https://www.youtube.com/embed/PiVTh0sI9L8?autoplay=1&rel=0', 'Asia Miles x Priscilla Wong — Commercial')" class="project-card group cursor-pointer bg-obsidian rounded-sm overflow-hidden border border-white/10 flex flex-col justify-between">
-          <div class="relative aspect-video overflow-hidden bg-slateDark">
-            <img src="https://img.youtube.com/vi/PiVTh0sI9L8/maxresdefault.jpg" alt="Asia Miles x Priscilla Wong" loading="lazy" class="project-img w-full h-full object-cover transition-transform duration-700" />
-            <div class="project-overlay opacity-0 transition-opacity duration-300 absolute inset-0 bg-obsidian/60 flex items-center justify-center">
-              <span class="w-12 h-12 rounded-full bg-gold text-obsidian flex items-center justify-center shadow-lg"><svg class="w-4 h-4 fill-current ml-0.5" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
-            </div>
-            <span class="absolute top-3 left-3 px-2.5 py-1 bg-obsidian/85 text-gold text-[10px] uppercase tracking-widest border border-white/10">Commercial</span>
-          </div>
-          <div class="p-5 flex items-start justify-between gap-4">
-            <div><h3 class="font-display text-lg font-bold text-white group-hover:text-gold transition-colors">Asia Miles x Priscilla Wong</h3><p class="text-xs text-gray-400 mt-1.5">Cinematography &amp; Commercial Unit</p></div>
-            <span class="text-xs uppercase tracking-wider text-gray-400 group-hover:text-white shrink-0 mt-1">Watch &rarr;</span>
-          </div>
-        </article>
-
-        <article data-category="commercial" onclick="openLightbox('https://www.youtube.com/embed/LUTj-5v5rq8?autoplay=1&rel=0', 'Citibank School — Commercial')" class="project-card group cursor-pointer bg-obsidian rounded-sm overflow-hidden border border-white/10 flex flex-col justify-between">
-          <div class="relative aspect-video overflow-hidden bg-slateDark">
-            <img src="https://img.youtube.com/vi/LUTj-5v5rq8/maxresdefault.jpg" alt="Citibank School" loading="lazy" class="project-img w-full h-full object-cover transition-transform duration-700" />
-            <div class="project-overlay opacity-0 transition-opacity duration-300 absolute inset-0 bg-obsidian/60 flex items-center justify-center">
-              <span class="w-12 h-12 rounded-full bg-gold text-obsidian flex items-center justify-center shadow-lg"><svg class="w-4 h-4 fill-current ml-0.5" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
-            </div>
-            <span class="absolute top-3 left-3 px-2.5 py-1 bg-obsidian/85 text-gold text-[10px] uppercase tracking-widest border border-white/10">Commercial</span>
-          </div>
-          <div class="p-5 flex items-start justify-between gap-4">
-            <div><h3 class="font-display text-lg font-bold text-white group-hover:text-gold transition-colors">Citibank School</h3><p class="text-xs text-gray-400 mt-1.5">Cinematography &amp; Commercial Unit</p></div>
-            <span class="text-xs uppercase tracking-wider text-gray-400 group-hover:text-white shrink-0 mt-1">Watch &rarr;</span>
-          </div>
-        </article>
-
-        <article data-category="commercial" onclick="openLightbox('https://www.youtube.com/embed/zUdTvMm3hWE?autoplay=1&rel=0', 'Heiliuba — Commercial')" class="project-card group cursor-pointer bg-obsidian rounded-sm overflow-hidden border border-white/10 flex flex-col justify-between">
-          <div class="relative aspect-video overflow-hidden bg-slateDark">
-            <img src="https://img.youtube.com/vi/zUdTvMm3hWE/maxresdefault.jpg" alt="Heiliuba" loading="lazy" class="project-img w-full h-full object-cover transition-transform duration-700" />
-            <div class="project-overlay opacity-0 transition-opacity duration-300 absolute inset-0 bg-obsidian/60 flex items-center justify-center">
-              <span class="w-12 h-12 rounded-full bg-gold text-obsidian flex items-center justify-center shadow-lg"><svg class="w-4 h-4 fill-current ml-0.5" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
-            </div>
-            <span class="absolute top-3 left-3 px-2.5 py-1 bg-obsidian/85 text-gold text-[10px] uppercase tracking-widest border border-white/10">Commercial</span>
-          </div>
-          <div class="p-5 flex items-start justify-between gap-4">
-            <div><h3 class="font-display text-lg font-bold text-white group-hover:text-gold transition-colors">Heiliuba</h3><p class="text-xs text-gray-400 mt-1.5">Production &amp; Cinematography</p></div>
-            <span class="text-xs uppercase tracking-wider text-gray-400 group-hover:text-white shrink-0 mt-1">Watch &rarr;</span>
-          </div>
-        </article>
-
-        <article data-category="commercial" onclick="openLightbox('https://www.youtube.com/embed/Sjc6KIz5F9o?autoplay=1&rel=0', 'Football Takes Over - WorldCup promo Sheraton Grand Doha')" class="project-card group cursor-pointer bg-obsidian rounded-sm overflow-hidden border border-white/10 flex flex-col justify-between">
-          <div class="relative aspect-video overflow-hidden bg-slateDark">
-            <img src="https://img.youtube.com/vi/Sjc6KIz5F9o/maxresdefault.jpg" alt="Football Takes Over - WorldCup promo Sheraton Grand Doha" loading="lazy" class="project-img w-full h-full object-cover transition-transform duration-700" />
-            <div class="project-overlay opacity-0 transition-opacity duration-300 absolute inset-0 bg-obsidian/60 flex items-center justify-center">
-              <span class="w-12 h-12 rounded-full bg-gold text-obsidian flex items-center justify-center shadow-lg"><svg class="w-4 h-4 fill-current ml-0.5" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
-            </div>
-            <span class="absolute top-3 left-3 px-2.5 py-1 bg-obsidian/85 text-gold text-[10px] uppercase tracking-widest border border-white/10">Commercial</span>
-          </div>
-          <div class="p-5 flex items-start justify-between gap-4">
-            <div><h3 class="font-display text-lg font-bold text-white group-hover:text-gold transition-colors">Football Takes Over - WorldCup promo Sheraton Grand Doha</h3><p class="text-xs text-gray-400 mt-1.5">Director of Photography, Cinematography &amp; Lighting Unit</p></div>
-            <span class="text-xs uppercase tracking-wider text-gray-400 group-hover:text-white shrink-0 mt-1">Watch &rarr;</span>
-          </div>
-        </article>
-
-        <!-- MUSIC VIDEOS (7) -->
-        <article data-category="music-video" onclick="openLightbox('https://www.youtube.com/embed/ctMNOA8zrCg?autoplay=1&rel=0', 'Exhausted — Fred Cheung')" class="project-card group cursor-pointer bg-obsidian rounded-sm overflow-hidden border border-white/10 flex flex-col justify-between">
-          <div class="relative aspect-video overflow-hidden bg-slateDark">
-            <img src="https://img.youtube.com/vi/ctMNOA8zrCg/maxresdefault.jpg" alt="Exhausted — Fred Cheung" loading="lazy" class="project-img w-full h-full object-cover transition-transform duration-700" />
-            <div class="project-overlay opacity-0 transition-opacity duration-300 absolute inset-0 bg-obsidian/60 flex items-center justify-center">
-              <span class="w-12 h-12 rounded-full bg-gold text-obsidian flex items-center justify-center shadow-lg"><svg class="w-4 h-4 fill-current ml-0.5" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
-            </div>
-            <span class="absolute top-3 left-3 px-2.5 py-1 bg-obsidian/85 text-gold text-[10px] uppercase tracking-widest border border-white/10">Music Video</span>
-          </div>
-          <div class="p-5 flex items-start justify-between gap-4">
-            <div><h3 class="font-display text-lg font-bold text-white group-hover:text-gold transition-colors">Exhausted — Fred Cheung</h3><p class="text-xs text-gray-400 mt-1.5">Cinematography &amp; Lighting Unit</p></div>
-            <span class="text-xs uppercase tracking-wider text-gray-400 group-hover:text-white shrink-0 mt-1">Watch &rarr;</span>
-          </div>
-        </article>
-
-        <article data-category="music-video" onclick="openLightbox('https://www.youtube.com/embed/jT6KTD3nQqU?autoplay=1&rel=0', 'The Perfect You — Fred Cheung')" class="project-card group cursor-pointer bg-obsidian rounded-sm overflow-hidden border border-white/10 flex flex-col justify-between">
-          <div class="relative aspect-video overflow-hidden bg-slateDark">
-            <img src="https://img.youtube.com/vi/jT6KTD3nQqU/hqdefault.jpg" alt="The Perfect You — Fred Cheung" loading="lazy" class="project-img w-full h-full object-cover transition-transform duration-700" />
-            <div class="project-overlay opacity-0 transition-opacity duration-300 absolute inset-0 bg-obsidian/60 flex items-center justify-center">
-              <span class="w-12 h-12 rounded-full bg-gold text-obsidian flex items-center justify-center shadow-lg"><svg class="w-4 h-4 fill-current ml-0.5" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
-            </div>
-            <span class="absolute top-3 left-3 px-2.5 py-1 bg-obsidian/85 text-gold text-[10px] uppercase tracking-widest border border-white/10">Music Video</span>
-          </div>
-          <div class="p-5 flex items-start justify-between gap-4">
-            <div><h3 class="font-display text-lg font-bold text-white group-hover:text-gold transition-colors">The Perfect You — Fred Cheung</h3><p class="text-xs text-gray-400 mt-1.5">Cinematography &amp; Lighting Unit</p></div>
-            <span class="text-xs uppercase tracking-wider text-gray-400 group-hover:text-white shrink-0 mt-1">Watch &rarr;</span>
-          </div>
-        </article>
-
-        <article data-category="music-video" onclick="openLightbox('https://www.youtube.com/embed/WyRxADo6030?autoplay=1&rel=0', 'The Last Time — Fred Cheung')" class="project-card group cursor-pointer bg-obsidian rounded-sm overflow-hidden border border-white/10 flex flex-col justify-between">
-          <div class="relative aspect-video overflow-hidden bg-slateDark">
-            <img src="https://img.youtube.com/vi/WyRxADo6030/maxresdefault.jpg" alt="The Last Time — Fred Cheung" loading="lazy" class="project-img w-full h-full object-cover transition-transform duration-700" />
-            <div class="project-overlay opacity-0 transition-opacity duration-300 absolute inset-0 bg-obsidian/60 flex items-center justify-center">
-              <span class="w-12 h-12 rounded-full bg-gold text-obsidian flex items-center justify-center shadow-lg"><svg class="w-4 h-4 fill-current ml-0.5" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
-            </div>
-            <span class="absolute top-3 left-3 px-2.5 py-1 bg-obsidian/85 text-gold text-[10px] uppercase tracking-widest border border-white/10">Music Video</span>
-          </div>
-          <div class="p-5 flex items-start justify-between gap-4">
-            <div><h3 class="font-display text-lg font-bold text-white group-hover:text-gold transition-colors">The Last Time — Fred Cheung</h3><p class="text-xs text-gray-400 mt-1.5">Cinematography &amp; Lighting Unit</p></div>
-            <span class="text-xs uppercase tracking-wider text-gray-400 group-hover:text-white shrink-0 mt-1">Watch &rarr;</span>
-          </div>
-        </article>
-
-        <article data-category="music-video" onclick="openLightbox('https://www.youtube.com/embed/ThSYElun8lE?autoplay=1&rel=0', 'Bad Movie Award — Fred Cheung')" class="project-card group cursor-pointer bg-obsidian rounded-sm overflow-hidden border border-white/10 flex flex-col justify-between">
-          <div class="relative aspect-video overflow-hidden bg-slateDark">
-            <img src="https://img.youtube.com/vi/ThSYElun8lE/maxresdefault.jpg" alt="Bad Movie Award — Fred Cheung" loading="lazy" class="project-img w-full h-full object-cover transition-transform duration-700" />
-            <div class="project-overlay opacity-0 transition-opacity duration-300 absolute inset-0 bg-obsidian/60 flex items-center justify-center">
-              <span class="w-12 h-12 rounded-full bg-gold text-obsidian flex items-center justify-center shadow-lg"><svg class="w-4 h-4 fill-current ml-0.5" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
-            </div>
-            <span class="absolute top-3 left-3 px-2.5 py-1 bg-obsidian/85 text-gold text-[10px] uppercase tracking-widest border border-white/10">Music Video</span>
-          </div>
-          <div class="p-5 flex items-start justify-between gap-4">
-            <div><h3 class="font-display text-lg font-bold text-white group-hover:text-gold transition-colors">Bad Movie Award — Fred Cheung</h3><p class="text-xs text-gray-400 mt-1.5">Cinematography &amp; Lighting Unit</p></div>
-            <span class="text-xs uppercase tracking-wider text-gray-400 group-hover:text-white shrink-0 mt-1">Watch &rarr;</span>
-          </div>
-        </article>
-
-        <article data-category="music-video" onclick="openLightbox('https://www.youtube.com/embed/po0m-kcWuSM?autoplay=1&rel=0', 'Crazy Love Song — Fred Cheung')" class="project-card group cursor-pointer bg-obsidian rounded-sm overflow-hidden border border-white/10 flex flex-col justify-between">
-          <div class="relative aspect-video overflow-hidden bg-slateDark">
-            <img src="https://img.youtube.com/vi/po0m-kcWuSM/maxresdefault.jpg" alt="Crazy Love Song — Fred Cheung" loading="lazy" class="project-img w-full h-full object-cover transition-transform duration-700" />
-            <div class="project-overlay opacity-0 transition-opacity duration-300 absolute inset-0 bg-obsidian/60 flex items-center justify-center">
-              <span class="w-12 h-12 rounded-full bg-gold text-obsidian flex items-center justify-center shadow-lg"><svg class="w-4 h-4 fill-current ml-0.5" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
-            </div>
-            <span class="absolute top-3 left-3 px-2.5 py-1 bg-obsidian/85 text-gold text-[10px] uppercase tracking-widest border border-white/10">Music Video</span>
-          </div>
-          <div class="p-5 flex items-start justify-between gap-4">
-            <div><h3 class="font-display text-lg font-bold text-white group-hover:text-gold transition-colors">Crazy Love Song — Fred Cheung</h3><p class="text-xs text-gray-400 mt-1.5">Cinematography &amp; Lighting Unit</p></div>
-            <span class="text-xs uppercase tracking-wider text-gray-400 group-hover:text-white shrink-0 mt-1">Watch &rarr;</span>
-          </div>
-        </article>
-
-        <article data-category="music-video" onclick="openLightbox('https://www.youtube.com/embed/INjpuUFnjqE?autoplay=1&rel=0', '絕望時請點播 — Stephanie Ho')" class="project-card group cursor-pointer bg-obsidian rounded-sm overflow-hidden border border-white/10 flex flex-col justify-between">
-          <div class="relative aspect-video overflow-hidden bg-slateDark">
-            <img src="https://img.youtube.com/vi/INjpuUFnjqE/maxresdefault.jpg" alt="絕望時請點播 — Stephanie Ho" loading="lazy" class="project-img w-full h-full object-cover transition-transform duration-700" />
-            <div class="project-overlay opacity-0 transition-opacity duration-300 absolute inset-0 bg-obsidian/60 flex items-center justify-center">
-              <span class="w-12 h-12 rounded-full bg-gold text-obsidian flex items-center justify-center shadow-lg"><svg class="w-4 h-4 fill-current ml-0.5" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
-            </div>
-            <span class="absolute top-3 left-3 px-2.5 py-1 bg-obsidian/85 text-gold text-[10px] uppercase tracking-widest border border-white/10">Music Video</span>
-          </div>
-          <div class="p-5 flex items-start justify-between gap-4">
-            <div><h3 class="font-display text-lg font-bold text-white group-hover:text-gold transition-colors">絕望時請點播 — Stephanie Ho</h3><p class="text-xs text-gray-400 mt-1.5">Cinematography &amp; Lighting Unit</p></div>
-            <span class="text-xs uppercase tracking-wider text-gray-400 group-hover:text-white shrink-0 mt-1">Watch &rarr;</span>
-          </div>
-        </article>
-
-        <article data-category="music-video" onclick="openLightbox('https://www.youtube.com/embed/qldK2Q0F-K4?autoplay=1&rel=0', 'Chill Son — WanKwong x PHA')" class="project-card group cursor-pointer bg-obsidian rounded-sm overflow-hidden border border-white/10 flex flex-col justify-between">
-          <div class="relative aspect-video overflow-hidden bg-slateDark">
-            <img src="https://img.youtube.com/vi/qldK2Q0F-K4/maxresdefault.jpg" alt="Chill Son — WanKwong x PHA" loading="lazy" class="project-img w-full h-full object-cover transition-transform duration-700" />
-            <div class="project-overlay opacity-0 transition-opacity duration-300 absolute inset-0 bg-obsidian/60 flex items-center justify-center">
-              <span class="w-12 h-12 rounded-full bg-gold text-obsidian flex items-center justify-center shadow-lg"><svg class="w-4 h-4 fill-current ml-0.5" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
-            </div>
-            <span class="absolute top-3 left-3 px-2.5 py-1 bg-obsidian/85 text-gold text-[10px] uppercase tracking-widest border border-white/10">Music Video</span>
-          </div>
-          <div class="p-5 flex items-start justify-between gap-4">
-            <div><h3 class="font-display text-lg font-bold text-white group-hover:text-gold transition-colors">Chill Son — WanKwong x PHA</h3><p class="text-xs text-gray-400 mt-1.5">Cinematography &amp; Lighting Unit</p></div>
-            <span class="text-xs uppercase tracking-wider text-gray-400 group-hover:text-white shrink-0 mt-1">Watch &rarr;</span>
-          </div>
-        </article>
-
-        <!-- CORPORATE & BRAND (2) -->
-        <article data-category="corporate" onclick="openLightbox('https://www.youtube.com/embed/xcUVYWJ_E9s?autoplay=1&rel=0', 'Infinitum Golf & DP World European Tour')" class="project-card group cursor-pointer bg-obsidian rounded-sm overflow-hidden border border-white/10 flex flex-col justify-between">
-          <div class="relative aspect-video overflow-hidden bg-slateDark">
-            <img src="https://img.youtube.com/vi/xcUVYWJ_E9s/maxresdefault.jpg" alt="Infinitum Golf & DP World European Tour" loading="lazy" class="project-img w-full h-full object-cover transition-transform duration-700" />
-            <div class="project-overlay opacity-0 transition-opacity duration-300 absolute inset-0 bg-obsidian/60 flex items-center justify-center">
-              <span class="w-12 h-12 rounded-full bg-gold text-obsidian flex items-center justify-center shadow-lg"><svg class="w-4 h-4 fill-current ml-0.5" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
-            </div>
-            <span class="absolute top-3 left-3 px-2.5 py-1 bg-obsidian/85 text-gold text-[10px] uppercase tracking-widest border border-white/10">Corporate &amp; Brand</span>
-          </div>
-          <div class="p-5 flex items-start justify-between gap-4">
-            <div><h3 class="font-display text-lg font-bold text-white group-hover:text-gold transition-colors">Infinitum Golf &amp; DP World European Tour</h3><p class="text-xs text-gray-400 mt-1.5">Cinematography &amp; Event Unit</p></div>
-            <span class="text-xs uppercase tracking-wider text-gray-400 group-hover:text-white shrink-0 mt-1">Watch &rarr;</span>
-          </div>
-        </article>
-
-        <article data-category="corporate" onclick="openLightbox('https://www.youtube.com/embed/TDQg13n9oio?autoplay=1&rel=0', 'Sun Life New Office — Corporate & Brand')" class="project-card group cursor-pointer bg-obsidian rounded-sm overflow-hidden border border-white/10 flex flex-col justify-between">
-          <div class="relative aspect-video overflow-hidden bg-slateDark">
-            <img src="https://img.youtube.com/vi/TDQg13n9oio/maxresdefault.jpg" alt="Sun Life New Office" loading="lazy" class="project-img w-full h-full object-cover transition-transform duration-700" />
-            <div class="project-overlay opacity-0 transition-opacity duration-300 absolute inset-0 bg-obsidian/60 flex items-center justify-center">
-              <span class="w-12 h-12 rounded-full bg-gold text-obsidian flex items-center justify-center shadow-lg"><svg class="w-4 h-4 fill-current ml-0.5" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
-            </div>
-            <span class="absolute top-3 left-3 px-2.5 py-1 bg-obsidian/85 text-gold text-[10px] uppercase tracking-widest border border-white/10">Corporate &amp; Brand</span>
-          </div>
-          <div class="p-5 flex items-start justify-between gap-4">
-            <div><h3 class="font-display text-lg font-bold text-white group-hover:text-gold transition-colors">Sun Life New Office</h3><p class="text-xs text-gray-400 mt-1.5">Production &amp; Cinematography</p></div>
-            <span class="text-xs uppercase tracking-wider text-gray-400 group-hover:text-white shrink-0 mt-1">Watch &rarr;</span>
-          </div>
-        </article>
-
-      </div>
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7" id="portfolio-grid"></div>
     </div>
   </section>
 
-  <!-- Capabilities / Services -->
-  <section id="services" class="py-24 bg-obsidian border-t border-white/5">
+  <!-- What We Do / Services -->
+  <section id="services" class="py-24 bg-obsidian film-grain border-t border-white/5">
     <div class="max-w-7xl mx-auto px-6 lg:px-10">
       <div class="max-w-2xl mb-16">
         <p class="text-gold text-xs uppercase tracking-widest font-semibold mb-2">Production Capabilities</p>
-        <h2 class="font-display text-3xl sm:text-5xl font-bold text-white mb-4">Built for Cinema, Broadcast &amp; Brands</h2>
+        <h2 class="font-display text-3xl sm:text-5xl font-bold text-white mb-4">What We Do</h2>
         <p class="text-gray-400 text-base leading-relaxed">
           Whether commissioning a full-service production or engaging our senior cinematography and camera units for an existing production slate, we scale dedicated teams to fit the brief.
         </p>
@@ -674,14 +244,15 @@
     </div>
   </section>
 
-  <!-- The Production Advantage (Why Us) -->
+  <!-- Why Non-Stop -->
   <section id="advantage" class="py-24 bg-charcoal border-t border-white/5">
     <div class="max-w-7xl mx-auto px-6 lg:px-10">
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
         <div class="lg:col-span-6">
-          <div class="relative rounded-sm overflow-hidden border border-white/10 shadow-2xl bg-obsidian">
+          <div class="relative rounded-sm overflow-hidden border border-white/10 shadow-2xl">
             <img
               src="why-us-bts.jpg"
+              onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1598899134739-24c46f58b8c0?auto=format&amp;fit=crop&w=1400&q=80';"
               alt="Non-Stop Film cinema camera package and crew on set"
               class="w-full h-auto object-cover"
             />
@@ -692,7 +263,7 @@
         </div>
 
         <div class="lg:col-span-6 space-y-6">
-          <p class="text-gold text-xs uppercase tracking-widest font-semibold">Why Non-Stop Film</p>
+          <p class="text-gold text-xs uppercase tracking-widest font-semibold">Why Non-Stop</p>
           <h2 class="font-display text-3xl sm:text-4xl font-bold text-white leading-tight">
             Theatrical Cinematography. Direct Production Efficiency.
           </h2>
@@ -728,72 +299,81 @@
     </div>
   </section>
 
-  <!-- Behind The Scenes & Production Scale Gallery -->
+  <!-- Behind The Scenes Gallery -->
   <section id="bts" class="py-24 bg-obsidian border-t border-white/5">
     <div class="max-w-7xl mx-auto px-6 lg:px-10">
       <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-6">
         <div>
-          <p class="text-gold text-xs uppercase tracking-widest font-semibold mb-2">Behind The Scenes</p>
-          <h2 class="font-display text-3xl sm:text-5xl font-bold text-white">On Set &amp; Production Scale</h2>
+          <p class="text-gold text-xs uppercase tracking-widest font-semibold mb-2">On Set &amp; Production Scale</p>
+          <h2 class="font-display text-3xl sm:text-5xl font-bold text-white">Behind The Scenes</h2>
         </div>
         <p class="text-gray-400 text-sm max-w-md leading-relaxed">
           From multi-camera studio builds and location lighting rigs in London to fast-moving commercial units in Hong Kong, see how we bring productions to life.
         </p>
       </div>
 
+      <!-- Asymmetric Editorial BTS Grid with Updated Captions -->
       <div class="grid grid-cols-1 md:grid-cols-12 gap-6">
+        <!-- BTS Photo 1: Location Management -->
         <div class="md:col-span-7 group relative rounded-sm overflow-hidden border border-white/10 aspect-[16/10] bg-charcoal">
           <img
             src="bts-1.jpg"
-            alt="Principal photography unit and lighting rig on set"
+            onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1585675100414-add2e465a136?auto=format&amp;fit=crop&w=1400&q=80';"
+            alt="Location management and historic venue production"
             class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
           />
           <div class="absolute inset-0 bg-gradient-to-t from-obsidian/90 via-transparent to-transparent flex items-end p-6">
             <div>
-              <span class="text-[11px] uppercase tracking-widest text-gold font-semibold">Principal Photography</span>
-              <p class="text-white font-display font-bold text-lg mt-0.5">Full Cinema Camera &amp; Lighting Unit</p>
+              <span class="text-[11px] uppercase tracking-widest text-gold font-semibold">Location Management</span>
+              <p class="text-white font-display font-bold text-lg mt-0.5">Securing Historic Venues &amp; Managing Complex Indoor Rigging</p>
             </div>
           </div>
         </div>
 
+        <!-- BTS Photo 2: International Field Production -->
         <div class="md:col-span-5 group relative rounded-sm overflow-hidden border border-white/10 aspect-[16/10] md:aspect-auto bg-charcoal">
           <img
             src="bts-2.jpg"
-            alt="Director of Photography operating cinema camera"
+            onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&amp;fit=crop&w=1200&q=80';"
+            alt="International field production and street execution"
             class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
           />
           <div class="absolute inset-0 bg-gradient-to-t from-obsidian/90 via-transparent to-transparent flex items-end p-6">
             <div>
-              <span class="text-[11px] uppercase tracking-widest text-gold font-semibold">Cinematography</span>
-              <p class="text-white font-display font-bold text-lg mt-0.5">Precision Framing &amp; Lens Craft</p>
+              <span class="text-[11px] uppercase tracking-widest text-gold font-semibold">International Field Production</span>
+              <p class="text-white font-display font-bold text-lg mt-0.5">Logistics, Crew Coordination &amp; Urban Shoot Execution</p>
             </div>
           </div>
         </div>
 
+        <!-- BTS Photo 3: Art Direction & Lighting Production -->
         <div class="md:col-span-5 group relative rounded-sm overflow-hidden border border-white/10 aspect-[16/10] md:aspect-auto bg-charcoal">
           <img
             src="bts-3.jpg"
-            alt="On-location commercial and drama shoot"
+            onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&amp;fit=crop&w=1200&q=80';"
+            alt="Art direction and lighting production setup"
             class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
           />
           <div class="absolute inset-0 bg-gradient-to-t from-obsidian/90 via-transparent to-transparent flex items-end p-6">
             <div>
-              <span class="text-[11px] uppercase tracking-widest text-gold font-semibold">Location Production</span>
-              <p class="text-white font-display font-bold text-lg mt-0.5">London &amp; Hong Kong Field Crews</p>
+              <span class="text-[11px] uppercase tracking-widest text-gold font-semibold">Art Direction &amp; Lighting Production</span>
+              <p class="text-white font-display font-bold text-lg mt-0.5">Full-Scale Spatial Styling &amp; Multi-Department Crew Deployment</p>
             </div>
           </div>
         </div>
 
+        <!-- BTS Photo 4: Versatile Commercial Environments -->
         <div class="md:col-span-7 group relative rounded-sm overflow-hidden border border-white/10 aspect-[16/10] bg-charcoal">
           <img
             src="bts-4.jpg"
-            alt="Video village monitor setup and crew collaboration"
+            onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1579566346927-c68383817a25?auto=format&amp;fit=crop&w=1400&q=80';"
+            alt="Versatile commercial environments and brand space production"
             class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
           />
           <div class="absolute inset-0 bg-gradient-to-t from-obsidian/90 via-transparent to-transparent flex items-end p-6">
             <div>
-              <span class="text-[11px] uppercase tracking-widest text-gold font-semibold">Client &amp; Agency Village</span>
-              <p class="text-white font-display font-bold text-lg mt-0.5">Real-Time Wireless Monitoring &amp; Direction</p>
+              <span class="text-[11px] uppercase tracking-widest text-gold font-semibold">Versatile Commercial Environments</span>
+              <p class="text-white font-display font-bold text-lg mt-0.5">End-to-End Production Control Across Unique Setups &amp; Brand Spaces</p>
             </div>
           </div>
         </div>
@@ -850,7 +430,7 @@
           <div class="pt-4 space-y-4 text-sm text-gray-300 border-t border-white/10">
             <div>
               <span class="block text-xs uppercase tracking-wider text-gray-500">Production &amp; New Business Enquiries</span>
-              <a href="mailto:benjamin@non-stopfilm.co.uk" class="text-white hover:text-gold font-medium text-base">benjamin@non-stopfilm.co.uk</a>
+              <a href="mailto:Hello@non-stopfilm.co.uk" class="text-white hover:text-gold font-medium text-base">Hello@non-stopfilm.co.uk</a>
             </div>
             <div>
               <span class="block text-xs uppercase tracking-wider text-gray-500">Production Hubs</span>
@@ -911,7 +491,7 @@
             </button>
 
             <p id="form-feedback" class="hidden text-sm text-gold text-center pt-2">
-              Thank you. Your brief has been prepared—please check your email client or reach us directly at benjamin@non-stopfilm.co.uk.
+              Thank you. Your brief has been prepared—please check your email client or reach us directly at Hello@non-stopfilm.co.uk.
             </p>
           </form>
         </div>
@@ -927,9 +507,9 @@
           <img src="logo.png" alt="Non-Stop Film" class="h-7 w-auto object-contain" />
         </div>
         <div class="flex items-center gap-6">
-          <a href="#work" class="hover:text-white transition-colors">Selected Credits</a>
-          <a href="#services" class="hover:text-white transition-colors">Capabilities</a>
-          <a href="#bts" class="hover:text-white transition-colors">On Set</a>
+          <a href="#work" class="hover:text-white transition-colors">Selected Portfolio</a>
+          <a href="#services" class="hover:text-white transition-colors">What We Do</a>
+          <a href="#bts" class="hover:text-white transition-colors">Behind The Scenes</a>
           <a href="#contact" class="hover:text-white transition-colors">Contact</a>
         </div>
         <p class="text-xs text-gray-500">&copy; 2026 Non-Stop Film. London &amp; Hong Kong. All rights reserved.</p>
@@ -945,29 +525,155 @@
     <div class="relative w-full max-w-5xl">
       <div class="flex items-center justify-between mb-4">
         <h3 id="lightbox-title" class="font-display text-lg font-bold text-white">Project Title</h3>
-        <button type="button" onclick="closeLightbox()" class="text-gray-400 hover:text-gold text-sm uppercase tracking-wider flex items-center gap-1">
+        <button onclick="closeLightbox()" class="text-gray-400 hover:text-gold text-sm uppercase tracking-wider flex items-center gap-1 cursor-pointer">
           Close <span class="text-xl leading-none">&times;</span>
         </button>
       </div>
       <div class="relative aspect-video bg-black border border-white/15 rounded-sm overflow-hidden shadow-2xl">
-        <iframe id="lightbox-iframe" class="w-full h-full" src="" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
+        <iframe 
+          id="lightbox-iframe" 
+          class="w-full h-full" 
+          src="" 
+          frameborder="0" 
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+          allowfullscreen>
+        </iframe>
       </div>
     </div>
   </div>
 
-  <!-- Interactive Scripts (Category Filtering & Lightbox) -->
+  <!-- Interactive Scripts & Ordered Portfolio -->
   <script>
-    const mobileBtn = document.getElementById('mobile-menu-btn');
-    const mobileMenu = document.getElementById('mobile-menu');
-    if (mobileBtn && mobileMenu) {
-      mobileBtn.addEventListener('click', () => {
-        mobileMenu.classList.toggle('hidden');
+    const portfolioItems = [
+      // Film & TV (Newest to Oldest)
+      { title: "The Cleanse", category: "film-tv", badge: "Film & TV", role: "Director of Photography, Cinematography & Lighting Unit", videoId: "NRHJoyolkvQ" },
+      { title: "Summer Daymare", category: "film-tv", badge: "Film & TV", role: "Cinematography & Narrative Unit", videoId: "lhwepx_6Lj4" },
+      { title: "ASURA", category: "film-tv", badge: "Film & TV", role: "Cinematography & Narrative Production", videoId: "mKY5_kCdfbc" },
+      { title: "From Here to There", category: "film-tv", badge: "Film & TV", role: "Cinematography & Production Unit", videoId: "TCmRkDwnPc8" },
+      { title: "25", category: "film-tv", badge: "Film & TV", role: "Cinematography & Narrative Unit", videoId: "YgqVhaN304I" },
+      { title: "Every Legend Ends", category: "film-tv", badge: "Film & TV", role: "Director of Photography / Camera Unit", videoId: "_fcgLke8mc0" },
+      { title: "Imagine If Black Boys Just Smiled At Each Other", category: "film-tv", badge: "Film & TV", role: "Cinematography & Visual Storytelling", videoId: "HUjVszPv-lc" },
+      { title: "See the Sunrise", category: "film-tv", badge: "Film & TV", role: "Cinematography & Camera Unit", videoId: "iKOuhjaDteo" },
+      { title: "Gongwoo Land II", category: "film-tv", badge: "Film & TV", role: "Cinematography & Drama Unit", videoId: "Ck9A3YM0-ZM" },
+      { title: "The Manual Of Love", category: "film-tv", badge: "Film & TV", role: "Cinematography & Narrative Production", videoId: "2zecK0d46zI" },
+      { title: "Another Day", category: "film-tv", badge: "Film & TV", role: "Cinematography & Camera Unit", videoId: "wrX2C-9JHaU" },
+      { title: "Dear to.", category: "film-tv", badge: "Film & TV", role: "Cinematography & Narrative Unit", videoId: "jNhwZAg4HkQ" },
+      { title: "Typing...", category: "film-tv", badge: "Film & TV", role: "Cinematography & Narrative Production", videoId: "eVnNuqVnqQ8" },
+      { title: "PUMPING HEART", category: "film-tv", badge: "Film & TV", role: "Cinematography & Production Unit", videoId: "B6PTyXBNROU" },
+      { title: "My Life Planning", category: "film-tv", badge: "Film & TV", role: "Cinematography & Drama Production", videoId: "KeyHsGmWRko" },
+      { title: "Our Midsummer Sprawl", category: "film-tv", badge: "Film & TV", role: "Cinematography & Narrative Unit", videoId: "UMYfzea-134" },
+      { title: "That Mum - Episode One", category: "film-tv", badge: "Film & TV", role: "Cinematography & Drama Production", videoId: "AzG-0n00pK8" },
+      { title: "That Mum - Episode Two", category: "film-tv", badge: "Film & TV", role: "Cinematography & Drama Production", videoId: "Z4UR5qqH-hY" },
+      { title: "Taiwan Story II", category: "film-tv", badge: "Film & TV", role: "Cinematography & Narrative Unit", videoId: "XyF3LMnlT64" },
+      { title: "HKSEDS Seeing Eye Guide Dog Diary", category: "film-tv", badge: "Film & TV", role: "Cinematography & Production Unit", videoId: "oTYjcRj7Wa4" },
+      { title: "Hero in Pain", category: "film-tv", badge: "Film & TV", role: "Cinematography & Drama Production", videoId: "xQeFAT-nJYk" },
+      { title: "Hero or Devil", category: "film-tv", badge: "Film & TV", role: "Cinematography & Narrative Unit", videoId: "q0QWszXrRC4" },
+      { title: "THe Drifter", category: "film-tv", badge: "Film & TV", role: "Cinematography & Narrative Unit", videoId: "9sQa6bFJGGM" },
+
+      // Music Video (Newest to Oldest)
+      { title: "One Up - C11AMPION", category: "music-video", badge: "Music Video", role: "Cinematography & Lighting Unit", videoId: "XYgSNNXtkDg" },
+      { title: "Power Play - C11AMPION", category: "music-video", badge: "Music Video", role: "Cinematography & Lighting Unit", videoId: "4lhdOdge2_A" },
+      { title: "Exhausted - Fred Cheung", category: "music-video", badge: "Music Video", role: "Cinematography & Lighting Unit", videoId: "ctMNOA8zrCg" },
+      { title: "The Perfect You - Fred Cheung feat. Puinam", category: "music-video", badge: "Music Video", role: "Cinematography & Lighting Unit", videoId: "vowzAswOU1g" },
+      { title: "The Last Time - Fred Cheung", category: "music-video", badge: "Music Video", role: "Cinematography & Lighting Unit", videoId: "bZ9hxMdyqlI" },
+      { title: "Bad Movie Award - Fred Cheung", category: "music-video", badge: "Music Video", role: "Cinematography & Lighting Unit", videoId: "ThSYElun8lE" },
+      { title: "絕望時請點播 - Stephanie Ho", category: "music-video", badge: "Music Video", role: "Cinematography & Lighting Unit", videoId: "INjpuUFnjqE" },
+      { title: "Chill Son - WanKwong x PHA", category: "music-video", badge: "Music Video", role: "Cinematography & Lighting Unit", videoId: "qldK2Q0F-K4" },
+      { title: "Crazy Love Song - Fred Cheung", category: "music-video", badge: "Music Video", role: "Cinematography & Lighting Unit", videoId: "po0m-kcWuSM" },
+      { title: "Fred Cheng Destination Ares", category: "music-video", badge: "Music Video", role: "Cinematography & Performance Unit", videoId: "5q0STS22zzk" },
+      { title: "Circle", category: "music-video", badge: "Music Video", role: "Cinematography & Lighting Unit", videoId: "ujPDgDy5gpU" },
+
+      // Corporate & Brand (Newest to Oldest)
+      { title: "BrightSmile", category: "corporate", badge: "Corporate & Brand", role: "Production & Cinematography", videoId: "X0pucyIcuVE" },
+      { title: "Infinitum Golf and the DP World European Tour 2022", category: "corporate", badge: "Corporate & Brand", role: "Cinematography & Event Unit", videoId: "xcUVYWJ_E9s" },
+      { title: "Sun Life New Office", category: "corporate", badge: "Corporate & Brand", role: "Production & Cinematography", videoId: "cDfAttdWGjw" },
+
+      // Commercials (Newest to Oldest)
+      { title: "Football Takes Over - WorldCup promo Sheraton Grand Doha", category: "commercial", badge: "Commercial", role: "Director of Photography, Cinematography & Lighting Unit", videoId: "Sjc6KIz5F9o" },
+      { title: "Flushd", category: "commercial", badge: "Commercial", role: "Cinematography & Commercial Unit", videoId: "hWYwxInqnII" },
+      { title: "Corinthia London - Make My Wish Come True", category: "commercial", badge: "Commercial", role: "Cinematography & Production Unit", videoId: "dXuHMFeMXDI" },
+      { title: "LGStyler", category: "commercial", badge: "Commercial", role: "Cinematography & Commercial Unit", videoId: "bW6eMZTYF5I" },
+      { title: "Ma Pak Leung", category: "commercial", badge: "Commercial", role: "Cinematography & Commercial Unit", videoId: "opIrBPPhUcQ" },
+      { title: "Yusaika", category: "commercial", badge: "Commercial", role: "Cinematography & Commercial Unit", videoId: "diIOJYSnprc" },
+      { title: "Citibank Cafe", category: "commercial", badge: "Commercial", role: "Cinematography & Commercial Unit", videoId: "55KoHwX-zJw" },
+      { title: "CitiBank School", category: "commercial", badge: "Commercial", role: "Cinematography & Commercial Unit", videoId: "LUTj-5v5rq8" },
+      { title: "Heiliuba", category: "commercial", badge: "Commercial", role: "Production & Cinematography", videoId: "zUdTvMm3hWE" },
+      { title: "Hung Fook Tong TVC", category: "commercial", badge: "Commercial", role: "Cinematography & Commercial Unit", videoId: "papCBXO03AE" },
+      { title: "Asia Miles x FAMA", category: "commercial", badge: "Commercial", role: "Cinematography & Commercial Unit", videoId: "plQkw2wnsrE" },
+      { title: "Asia Miles x Football", category: "commercial", badge: "Commercial", role: "Cinematography & Commercial Unit", videoId: "-L9t9KeadAA" },
+      { title: "Asia Miles Presents PayOnceEarnTwice", category: "commercial", badge: "Commercial", role: "Cinematography & Commercial Unit", videoId: "zzeI_0pYYHY" },
+      { title: "Asia Miles x Priscilla Wong", category: "commercial", badge: "Commercial", role: "Cinematography & Commercial Unit", videoId: "PiVTh0sI9L8" },
+      { title: "Chanel x Priscilla Wong", category: "commercial", badge: "Commercial", role: "Cinematography & Fashion Unit", videoId: "AbhGpx-EqAM" },
+      { title: "Pfizer Celebrex", category: "commercial", badge: "Commercial", role: "Cinematography & Commercial Unit", videoId: "5aLZSdaGYq0" },
+      { title: "Tissot Heritage 1936 x Louis Cheung", category: "commercial", badge: "Commercial", role: "Cinematography & Commercial Unit", videoId: "nrdfbx5hjhM" },
+      { title: "Tissot Heritage 1936 Gravity", category: "commercial", badge: "Commercial", role: "Cinematography & Commercial Unit", videoId: "v8_QHZKnVgo" },
+      { title: "Tissot Heritage 1936 Hairstylist", category: "commercial", badge: "Commercial", role: "Cinematography & Commercial Unit", videoId: "xCyewHKqNw8" },
+      { title: "SofaSoda Improvisation Class", category: "commercial", badge: "Commercial", role: "Cinematography & Commercial Unit", videoId: "Xnp8KbPczkE" },
+      { title: "SofaSoda You Are What You Wear", category: "commercial", badge: "Commercial", role: "Cinematography & Commercial Unit", videoId: "0tjr0idnplk" },
+      { title: "SofaSoda Futurehood", category: "commercial", badge: "Commercial", role: "Cinematography & Commercial Unit", videoId: "4PnGUI_WnOI" },
+      { title: "Snapask TVC", category: "commercial", badge: "Commercial", role: "Cinematography & Commercial Unit", videoId: "JB7CLZAcIOA" },
+      { title: "Snapask English Course", category: "commercial", badge: "Commercial", role: "Cinematography & Commercial Unit", videoId: "kmKCCORNXfM" },
+      { title: "Snapask Chinese Course", category: "commercial", badge: "Commercial", role: "Cinematography & Commercial Unit", videoId: "3cXZD9WHEf4" },
+      { title: "Men's Bigen", category: "commercial", badge: "Commercial", role: "Cinematography & Commercial Unit", videoId: "OdCsM0SpinI" }
+    ];
+
+    const portfolioGrid = document.getElementById('portfolio-grid');
+
+    function renderPortfolio(filter = 'all') {
+      portfolioGrid.innerHTML = '';
+
+      const itemsToRender = filter === 'all'
+        ? portfolioItems
+        : portfolioItems.filter(item => item.category === filter);
+
+      itemsToRender.forEach(item => {
+        const safeTitle = item.title.replace(/'/g, "\\'");
+        const thumbSrc = `https://img.youtube.com/vi/${item.videoId}/maxresdefault.jpg`;
+
+        const card = document.createElement('article');
+        card.className = 'project-card group cursor-pointer bg-obsidian rounded-sm overflow-hidden border border-white/10 flex flex-col justify-between';
+        card.setAttribute('data-category', item.category);
+        card.setAttribute('onclick', `openLightbox('https://www.youtube.com/embed/${item.videoId}?autoplay=1&rel=0', '${safeTitle} — ${item.badge}')`);
+
+        card.innerHTML = `
+          <div class="relative aspect-video overflow-hidden bg-slateDark">
+            <img
+              src="${thumbSrc}"
+              onerror="this.onerror=null;this.src='https://img.youtube.com/vi/${item.videoId}/hqdefault.jpg';"
+              alt="${item.title}"
+              loading="lazy"
+              class="project-img w-full h-full object-cover transition-transform duration-700"
+            />
+            <div class="project-overlay opacity-0 transition-opacity duration-300 absolute inset-0 bg-obsidian/60 flex items-center justify-center">
+              <span class="w-12 h-12 rounded-full bg-gold text-obsidian flex items-center justify-center shadow-lg">
+                <svg class="w-4 h-4 fill-current ml-0.5" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+              </span>
+            </div>
+            <span class="absolute top-3 left-3 px-2.5 py-1 bg-obsidian/85 backdrop-blur-md text-gold text-[10px] uppercase tracking-widest border border-white/10">
+              ${item.badge}
+            </span>
+          </div>
+          <div class="p-5 flex items-start justify-between gap-4">
+            <div>
+              <h3 class="font-display text-lg font-bold text-white group-hover:text-gold transition-colors leading-snug">${item.title}</h3>
+              <p class="text-xs text-gray-400 mt-1.5">${item.role}</p>
+            </div>
+            <span class="text-xs uppercase tracking-wider text-gray-400 group-hover:text-white shrink-0 mt-1">Watch &rarr;</span>
+          </div>
+        `;
+        portfolioGrid.appendChild(card);
       });
     }
 
-    const filterButtons = document.querySelectorAll('.filter-btn');
-    const projectCards = document.querySelectorAll('#portfolio-grid article');
+    renderPortfolio('all');
 
+    const mobileBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    mobileBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+
+    const filterButtons = document.querySelectorAll('.filter-btn');
     filterButtons.forEach(btn => {
       btn.addEventListener('click', () => {
         filterButtons.forEach(b => {
@@ -978,13 +684,7 @@
         btn.classList.add('bg-gold', 'text-obsidian', 'font-semibold');
 
         const selected = btn.getAttribute('data-filter');
-        projectCards.forEach(card => {
-          if (selected === 'all' || card.getAttribute('data-category') === selected) {
-            card.style.display = 'flex';
-          } else {
-            card.style.display = 'none';
-          }
-        });
+        renderPortfolio(selected);
       });
     });
 
@@ -1005,14 +705,12 @@
       document.body.style.overflow = '';
     }
 
-    if (lightbox) {
-      lightbox.addEventListener('click', (e) => {
-        if (e.target === lightbox) closeLightbox();
-      });
-    }
+    lightbox.addEventListener('click', (e) => {
+      if (e.target === lightbox) closeLightbox();
+    });
 
     document.addEventListener('keydown', (e) => {
-      if (e.key === 'Escape' && lightbox && !lightbox.classList.contains('hidden')) {
+      if (e.key === 'Escape' && !lightbox.classList.contains('hidden')) {
         closeLightbox();
       }
     });
@@ -1020,25 +718,23 @@
     const inquiryForm = document.getElementById('inquiry-form');
     const formFeedback = document.getElementById('form-feedback');
 
-    if (inquiryForm) {
-      inquiryForm.addEventListener('submit', (e) => {
-        e.preventDefault();
-        const name = document.getElementById('name').value;
-        const company = document.getElementById('company').value;
-        const email = document.getElementById('email').value;
-        const type = document.getElementById('project-type').value;
-        const budget = document.getElementById('budget').value;
-        const message = document.getElementById('message').value;
+    inquiryForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const name = document.getElementById('name').value;
+      const company = document.getElementById('company').value;
+      const email = document.getElementById('email').value;
+      const type = document.getElementById('project-type').value;
+      const budget = document.getElementById('budget').value;
+      const message = document.getElementById('message').value;
 
-        const subject = encodeURIComponent(`New Production Enquiry: ${company} (${type})`);
-        const body = encodeURIComponent(
-          `Name: ${name}\nCompany: ${company}\nEmail: ${email}\nProduction Category: ${type}\nEstimated Budget: ${budget}\n\nProject Brief:\n${message}`
-        );
+      const subject = encodeURIComponent(`New Production Enquiry: ${company} (${type})`);
+      const body = encodeURIComponent(
+        `Name: ${name}\nCompany: ${company}\nEmail: ${email}\nProduction Category: ${type}\nEstimated Budget: ${budget}\n\nProject Brief:\n${message}`
+      );
 
-        if (formFeedback) formFeedback.classList.remove('hidden');
-        window.location.href = `mailto:benjamin@non-stopfilm.co.uk?subject=${subject}&body=${body}`;
-      });
-    }
+      formFeedback.classList.remove('hidden');
+      window.location.href = `mailto:Hello@non-stopfilm.co.uk?subject=${subject}&body=${body}`;
+    });
   </script>
 </body>
 </html>
